@@ -4,11 +4,11 @@
 **Wat ga je vandaag doen?**
   style sheet aanmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-  te weinig mental suport
+  te weinig mental support
 
 # Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-  mental suport
+  mental support
 **Wat ga je vandaag doen?**
   Begin maken aan de home page
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
