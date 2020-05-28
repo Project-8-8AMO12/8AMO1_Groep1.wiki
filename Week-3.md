@@ -2,9 +2,9 @@
 **Wat heb je sinds de vorige stand-up gedaan?**
   De takenlijst toegevoegd. Gewerkt aan actoren en rechten.
 **Wat ga je vandaag doen?**
-  style sheet aanmaken.
+  Werken aan de stylesheet
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-  
+  nee, maar de stylesheet en de homepage moeten wel op elkaar afgestemd zijn. En dus is communicatie erg belangrijk
 
 # Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
