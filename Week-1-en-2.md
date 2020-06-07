@@ -10,6 +10,7 @@ Het kanban board is aangemaakt. De samenwerking ging erg goed. We hebben ook al 
 # Actoren en rechten
 Gedaan door: Jelmer
 [Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
+![](https://i.gyazo.com/59977d2f6d32845bef38ace39d69667d.png)
 
 # Evaluatie Oefen-repository aanmaken
 Gedaan door: Jelmer, Tim, Jazzly
