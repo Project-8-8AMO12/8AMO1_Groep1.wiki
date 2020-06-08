@@ -1,22 +1,22 @@
 # Maandag
 
-## Naam1
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+gewerkt aan de home page en style sheet.
 **Wat ga je vandaag doen?**
-
+de homepage afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ja, misschien nog iets te weinig kennis van laravel. Maar moet wel goed komen.
 
-
-## Naam2 
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+geoefend met laravel door middel van linkedin learning. Waardoor ik verder kan met de contact page.
 **Wat ga je vandaag doen?**
-
+De contact page maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja, iets te weinig kennis van laravel.
 
-
-## Naam3
+## Jazzly
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
