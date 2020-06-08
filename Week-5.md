@@ -18,11 +18,11 @@ Ja, iets te weinig kennis van laravel.
 
 ## Jazzly
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+dashboard gerealiseerd.
 **Wat ga je vandaag doen?**
-
+dashboard aan jelmer geven.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
 # Donderdag
 
