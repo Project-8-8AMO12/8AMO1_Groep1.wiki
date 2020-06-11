@@ -26,13 +26,15 @@ nee
 
 # Donderdag
 
-## Naam1
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan een het maken van de homepage in bootstrap. Ik had de homepage eerst zonder bootstrap gemaakt.
 **Wat ga je vandaag doen?**
-
+Verder werken aan de bootstrap versie van de homepage en deze in laravel zetten.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Laravel commandos werken niet. En Bootstrap werkt naar mijn mening niet erg flexibel en naar mijn mening is het design
+dus lastig in bootstrap te zetten.
+Moeite met het gebruik van laravel.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
