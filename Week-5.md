@@ -38,11 +38,11 @@ Moeite met het gebruik van laravel.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Verder gewerkt aan de contact page.
 **Wat ga je vandaag doen?**
-
+de contact page afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee ik verwacht op dit moment geen problemen
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
