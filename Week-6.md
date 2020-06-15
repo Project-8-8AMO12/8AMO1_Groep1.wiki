@@ -16,9 +16,9 @@ github werkende krijgen en verder beginnen aan de link pagina.
 Nee, ik denk dat het wel goed komt
 ## Jazzly
 **Wat heb je sinds de vorige stand-up gedaan?**
-cursus
+Ik ben nu een cursus aan het doen.
 **Wat ga je vandaag doen?**
-cursus
+de cursus afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
 # Donderdag
