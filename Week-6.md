@@ -9,7 +9,7 @@ Home page afmaken en opleveren.
 Nee, niet op dit moment.
 ## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+De contact pagina afgemaakt.
 **Wat ga je vandaag doen?**
 github werkende krijgen en verder beginnen aan de link pagina.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
