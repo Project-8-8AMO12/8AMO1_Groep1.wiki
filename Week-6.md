@@ -1,19 +1,19 @@
 # Maandag
 
-## Naam
+## Jelmer
+**Wat heb je sinds de vorige stand-up gedaan?**
+Groot deel van de home page gemaakt.
+**Wat ga je vandaag doen?**
+Home page afmaken en opleveren.
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, niet op dit moment.
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
-
+github werkende krijgen en verder beginnen aan de link pagina.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee, ik denk dat het wel goed komt
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
