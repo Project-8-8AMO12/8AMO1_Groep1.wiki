@@ -14,13 +14,13 @@ De contact pagina afgemaakt.
 github werkende krijgen en verder beginnen aan de link pagina.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee, ik denk dat het wel goed komt
-## Naam
+## Jazzly
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+cursus
 **Wat ga je vandaag doen?**
-
+cursus
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Donderdag
 
 ## Naam
