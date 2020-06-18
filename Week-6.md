@@ -30,12 +30,15 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+IK heb aan de verder gewerkt aan de homepage. De homepage is bijna af.
 
 **Wat ga je vandaag doen?**
+Verder werken aan de homepage en de andere pagina's maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Te weinig tijd. 
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
