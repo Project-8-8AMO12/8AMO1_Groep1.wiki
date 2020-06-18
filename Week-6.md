@@ -38,7 +38,7 @@ IK heb aan de verder gewerkt aan de homepage. De homepage is bijna af.
 Verder werken aan de homepage en de andere pagina's maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-Te weinig tijd. 
+Te weinig tijd door andere vakken. 
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
