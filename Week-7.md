@@ -1,7 +1,6 @@
 # Donderdag
 
-## Naam
-Jelmer
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
 een opzet gemaakt van de homepage, de stertselaar pagina en de depotpagina.
 
